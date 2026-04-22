@@ -1,0 +1,19 @@
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+bin/
+obj/
+
+# System
+.DS_Store
+Thumbs.db
